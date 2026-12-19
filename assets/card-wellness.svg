@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="540" height="320" role="img" aria-label="card-wellness">
+<defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d9a"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1030"/><stop offset="1" stop-color="#110a2c"/></linearGradient>
+<radialGradient id="gl" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#7b2ff7" stop-opacity=".35"/><stop offset="1" stop-color="#7b2ff7" stop-opacity="0"/></radialGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter></defs>
+<rect width="540" height="320" rx="20" fill="url(#bg)"/><rect width="540" height="320" rx="20" fill="url(#gl)"/>
+<rect x="1.5" y="1.5" width="537" height="317" rx="19" fill="none" stroke="url(#bd)" stroke-width="1.5" stroke-opacity=".4"/>
+<rect x="1.5" y="1.5" width="537" height="317" rx="19" fill="none" stroke="url(#bd)" stroke-width="3" pathLength="1000" stroke-dasharray="140 860" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="6s" repeatCount="indefinite"/></rect>
+<text x="32" y="56" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="25" fill="#ffffff">Student Wellness Tracker</text>
+<text x="32" y="82" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="13.5" font-weight="700" fill="#ff3d9a" letter-spacing=".5">Peer-community mental health platform · 2026</text>
+<text x="32" y="112" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" fill="#7b2ff7" font-weight="700">▸</text>
+<text x="52" y="112" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#cbd6ff">Peer-community wellness platform in React + Vite</text>
+<text x="52" y="134" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#cbd6ff">with 8+ feature modules</text>
+<text x="32" y="165" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" fill="#7b2ff7" font-weight="700">▸</text>
+<text x="52" y="165" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#cbd6ff">Sign-in limited to verified @neu.edu.ph accounts via</text>
+<text x="52" y="187" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#cbd6ff">Google OAuth + Supabase; fixed redirect race conditions</text>
+<text x="32" y="218" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="14" fill="#7b2ff7" font-weight="700">▸</text>
+<text x="52" y="218" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#cbd6ff">Admin moderation dashboard with tabbed content</text>
+<text x="52" y="240" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#cbd6ff">review and stat cards</text>
+<rect x="32" y="266" width="66" height="28" rx="14" fill="#ff3d9a" fill-opacity=".1" stroke="#ff3d9a" stroke-opacity=".6"/><text x="65" y="285" text-anchor="middle" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#e6ecff">React</text>
+<rect x="106" y="266" width="57" height="28" rx="14" fill="#ff3d9a" fill-opacity=".1" stroke="#ff3d9a" stroke-opacity=".6"/><text x="134" y="285" text-anchor="middle" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#e6ecff">Vite</text>
+<rect x="171" y="266" width="90" height="28" rx="14" fill="#ff3d9a" fill-opacity=".1" stroke="#ff3d9a" stroke-opacity=".6"/><text x="216" y="285" text-anchor="middle" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#e6ecff">Supabase</text>
+<rect x="269" y="266" width="124" height="28" rx="14" fill="#ff3d9a" fill-opacity=".1" stroke="#ff3d9a" stroke-opacity=".6"/><text x="331" y="285" text-anchor="middle" font-family="'Fira Code','JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12.5" font-weight="700" fill="#e6ecff">Google OAuth</text>
+</svg>
